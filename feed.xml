@@ -1,20 +1,48 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title><![CDATA[서울 지역 정보 포털]]></title>
+  <title><![CDATA[정보 포털]]></title>
   <link>https://namanavi.com</link>
-  <description><![CDATA[서울 정보 포털 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
-  <language>ko-KR</language>
-  <pubDate>Wed, 05 Aug 2026 12:32:40 GMT</pubDate>
-  <lastBuildDate>Wed, 05 Aug 2026 12:32:40 GMT</lastBuildDate>
+  <description><![CDATA[정보 포털 - 지역 정보 포털 관련 최신 소식 및 가이드]]></description>
+  <language>ko</language>
+  <pubDate>Fri, 07 Aug 2026 14:00:40 GMT</pubDate>
+  <lastBuildDate>Fri, 07 Aug 2026 14:00:40 GMT</lastBuildDate>
   <atom:link href="https://namanavi.com/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[서울 지역 정보 포털 - 공식 홈페이지 오픈 안내]]></title>
-      <link>https://namanavi.com/</link>
-      <guid isPermaLink="true">https://namanavi.com/</guid>
-      <description><![CDATA[서울 정보 포털 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
-      <pubDate>Wed, 05 Aug 2026 12:32:40 GMT</pubDate>
+      <title><![CDATA[고객님의 소중한 호기심을 해결해 드릴 데모 버전 데이터 마이닝 분석서입니다 ^^]]></title>
+      <link>https://namanavi.com/posts/field_note-003-139uj81.html</link>
+      <guid isPermaLink="true">https://namanavi.com/posts/field_note-003-139uj81.html</guid>
+      <description><![CDATA[## 관찰 기록: 2011년 E3 데모 빌드 메모리 주소 0x1A4F의 비밀 "이거 어차피 버려진 찌꺼기 파일인데 왜 밤을 새워가며 뜯어보고 있는 거야?"라는 동료의 핀잔은 저의 프로페셔널한 탐구욕을 자극하기에 아주 충분했답니다. ^^ 2011년 6월 배포되었던 다크소]]></description>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[홍대 바닥에서 월세 내고 살아남으신 귀하신 분들과 제 처참한 통장 잔고를 정중히 비교해 드립니다^^]]></title>
+      <link>https://namanavi.com/posts/guide-002-13rf8mj.html</link>
+      <guid isPermaLink="true">https://namanavi.com/posts/guide-002-13rf8mj.html</guid>
+      <description><![CDATA["사장님, 이번 달 카드 매출이 3,200만 원이나 찍혔는데 왜 제 통장 잔고는 마이너스 480만 원일까요?" 2023년 가을, 홍대 서교동 이면도로에서 제가 가게 문을 닫으며 세무사님께 울부짖었던 실제 대화이옵니다^^ 참으로 가슴 아픈 기억이지만, 우리 고귀하신 예비]]></description>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[사장님껜 비밀입니다^^ 단골 손님이 폭로하는 룸 서비스업 가격대별 진짜 마진율 비교 분석! (feat. 지역 정보 포털)]]></title>
+      <link>https://namanavi.com/posts/major_compare-004-1q7ktx7.html</link>
+      <guid isPermaLink="true">https://namanavi.com/posts/major_compare-004-1q7ktx7.html</guid>
+      <description><![CDATA[룸 구석에 놓인 캐리어 벽걸이 에어컨(CSF-A061CS)의 송풍 소음과 TJ미디어 B80 반주기 화면의 깜빡임만 봐도 그 방의 진짜 한 시간짜리 마진이 계산됩니다. 흔히 인테리어가 럭셔리해야 고마진을 남길 수 있다고 믿으시지만, 사실은 완전히 정반대랍니다^^ 매주 세]]></description>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[진짜 정보는 편집실 구석에 있습니다: 지역 정보 포털이 숨겨둔 9초의 진실과 선택 가이드 ^^]]></title>
+      <link>https://namanavi.com/posts/myth-001-o3xfuk.html</link>
+      <guid isPermaLink="true">https://namanavi.com/posts/myth-001-o3xfuk.html</guid>
+      <description><![CDATA[9초. 1982년 런던의 허름한 편집실에서 잘려 나간 35mm 필름 조각의 정확한 러닝타임입니다. 고객님들이 스크린에서 보신 그 환상적인 유니콘은 사실 거장 감독의 치밀한 예술적 설계도가 아니라, 마감 직전에 터진 사운드 싱크 오류를 막으려던 편집팀의 눈물겨운 땜질 작]]></description>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[압구정 커스텀 성지에서 발견한 2003 파리 덩크 복원의 딜레마와 박스 보존의 냉혹한 현실^^]]></title>
+      <link>https://namanavi.com/posts/qa-005-tnhrw4.html</link>
+      <guid isPermaLink="true">https://namanavi.com/posts/qa-005-tnhrw4.html</guid>
+      <description><![CDATA[0.1mm의 스티치 오차와 박스 모서리의 3mm 찢어짐이 결국 리셀가 2,500만 원이라는 무자비한 감가로 이어지는 현장을 제 눈으로 직접 목격했습니다^^ 고객님의 소중한 자산을 지켜드리기 위해 밤낮으로 고민하는 커스텀 작가로서, 이 냉혹한 스니커즈 판의 현실은 언제나]]></description>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
     </item>
 </channel>
 </rss>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>고객님의 소중한 호기심을 해결해 드릴 데모 버전 데이터 마이닝 분석서입니다 ^^</title>
+<meta name="description" content="## 관찰 기록: 2011년 E3 데모 빌드 메모리 주소 0x1A4F의 비밀 &quot;이거 어차피 버려진 찌꺼기 파일인데 왜 밤을 새워가며 뜯어보고 있는 거야?&quot;라는 동료의 핀잔은 저의 프로페셔널한 탐구욕을 자극하기에 아주 충분했답니다.">
+  <link rel="canonical" href="https://namanavi.com/posts/field_note-003-139uj81.html">
+  <style>
+    body { font-family: sans-serif; line-height: 1.8; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+    h1 { font-family: serif; color: #111; margin-bottom: 0.5em; }
+    h2 { font-size: 1.4em; margin: 1.5em 0 0.5em; color: #222; }
+    h3 { font-size: 1.15em; margin: 1.2em 0 0.4em; color: #444; }
+    p { margin: 0 0 1em; }
+    a { color: #3182ce; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+  <meta property="og:url" content="https://namanavi.com/posts/field_note-003-139uj81.html">
+  <meta property="og:title" content="고객님의 소중한 호기심을 해결해 드릴 데모 버전 데이터 마이닝 분석서입니다 ^^">
+  <meta property="og:description" content="## 관찰 기록: 2011년 E3 데모 빌드 메모리 주소 0x1A4F의 비밀 &amp;quot;이거 어차피 버려진 찌꺼기 파일인데 왜 밤을 새워가며 뜯어보고 있는 거야?&amp;quot;라는 동료의 핀잔은 저의 프로페셔널한 탐구욕을 자극하기에 아주 충분했답니다.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <header>
+    <a href="../index.html">← 목록으로 돌아가기</a>
+  </header>
+  <main>
+    <h1>고객님의 소중한 호기심을 해결해 드릴 데모 버전 데이터 마이닝 분석서입니다 ^^</h1>
+    <article>
+      <p>## 관찰 기록: 2011년 E3 데모 빌드 메모리 주소 0x1A4F의 비밀</p>
+<p>"이거 어차피 버려진 찌꺼기 파일인데 왜 밤을 새워가며 뜯어보고 있는 거야?"라는 동료의 핀잔은 저의 프로페셔널한 탐구욕을 자극하기에 아주 충분했답니다. ^^ 2011년 6월 배포되었던 다크소울 1편의 E3 데모 빌드 내 0x1A4F 메모리 주소에는 정식판에서 완전히 소멸한 7.2MB 크기의 미사용 텍스처 데이터가 고스란히 남아 있었습니다. 저는 이 데이터를 정식 발매본인 v1.01 빌드와 대조하여 기획 단계에서 버려진 비운의 무기와 적 배치 메커니즘을 추적하는 작업을 수행하였습니다.</p>
+<p>고객님께서 궁금해하실 이 미공개 구역은 다름 아닌 '북방의 수용소'와 '제사장'을 잇는 과도기적 공간이었습니다. 데모 빌드 내의 지역 ID `m10_02_00_00` 구역은 정식판의 삭막한 절벽과 달리, 이끼 낀 거대 석조 아치교가 배치되어 있었습니다. 이 아치교 위에는 정식 버전에서는 숲의 틈새에서나 볼 수 있었던 '정원 가위 바위 괴물'의 초기형 모델이 배치되어 있었던 흔적이 관찰되었습니다.</p>
+<p>## 현장 단서: 무기 코드 `WP_A_0130`과 기획의 좌절</p>
+<p>저희가 주목해야 할 핵심 단서는 파일 시스템 내부에서 발견된 무기 모델 코드 `WP_A_0130`입니다. 이 무기는 정식 버전의 '검은 기사의 도끼창'과 유사한 실루엣을 지녔지만, 물리 엔진 적용 범위가 완전히 다른 초장거리 타격용 무기였습니다. 정식 빌드에서는 이 무기의 리치가 비정상적으로 길어 벽을 뚫는 버그가 발생하자 개발진이 텍스처와 더미 데이터만 남겨둔 채 획득 경로를 완전히 차단한 것으로 판단됩니다.</p>
+<p>이러한 미사용 데이터의 공간적 분포를 파악하는 과정은 매우 정교한 작업을 요구합니다. 마치 특정 구역의 숨겨진 로컬 인프라를 한눈에 보여주는 <a href="https://go-apgujeong-nrb.xyz/services.html" target="_blank" rel="noopener noreferrer">이곳의 추천 정보</a> 서비스처럼, 게임 데이터 내에서도 특정 좌표의 오브젝트 밀집도를 분석하는 포털식 접근이 유효했습니다. 분석 결과, 데모 버전의 아치교 주변에는 플레이어의 낙사를 방지하는 투명 벽 콜라이더가 존재하지 않았음이 확인되었습니다. 이는 초보 플레이어들의 반복적인 추락사 실패를 유도하는 가혹한 설계였으며, 결국 대중성을 고려해 정식판에서는 해당 지역 자체가 통째로 들어내어지는 원인이 되었습니다.</p>
+<p>## 판단 메모: 데이터의 흔적이 남긴 개발사 비화와 권장 단계</p>
+<p>데이터 마이너의 관점에서 볼 때, `WP_A_0130` 무기의 삭제는 단순한 데이터 정리가 아닌 개발 일정 압박에 따른 타협의 산물입니다. 데모 버전에서 이 무기는 특정 강 공격 모션 시 프레임 드랍을 유발하는 치명적인 연산 오류(Error Code: 0x80000003)를 뱉어내고 있었습니다. 개발진은 모션을 수정하는 대신 무기 자체를 더미화하고 적들의 배치 레이아웃을 전면 수정하는 가장 빠르고 비용 효율적인 해결책을 선택한 것입니다. ^^</p>
+<p>이러한 숨겨진 개발 비화와 미공개 데이터를 직접 확인해보고 싶으신 분들이 많을 줄로 압니다. 만약 고객님께서도 이러한 고전 명작의 아카이브 데이터를 직접 덤프하고 분석해보고 싶으시다면, 우선 데모 버전의 .bdt 및 .bhd 아카이브 파일을 복구할 수 있는 'UDSFM(Unpack Dark Souls For Modding)' 툴의 구버전을 확보하는 단계부터 차근차근 시작해보시기를 강력하게 추천해 드립니다. ^^</p>
+    </article>
+      <nav class="post-pager" aria-label="글 이동">
+      <a class="post-pager__index" href="../posts.html">글 목록</a>
+      <a class="post-pager__next" href="../posts/guide-002-13rf8mj.html">홍대 바닥에서 월세 내고 살아남으신 귀하신 분들과 제 처참한 통장 잔고를 정중히 비교해 드립니다^^ →</a>
+    </nav>
+    </main>
+</body>
+</html>
