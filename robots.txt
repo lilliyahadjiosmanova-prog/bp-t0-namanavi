@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://namanavi.com/sitemap-index.xml
+
 Sitemap: https://namanavi.com/sitemap.xml
 Sitemap: https://namanavi.com/sitemap-pages.xml
-Sitemap: https://namanavi.com/sitemap-index.xml
